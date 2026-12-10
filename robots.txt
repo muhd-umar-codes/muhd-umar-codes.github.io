@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muhd-umar-codes.github.io/sitemap.xml
